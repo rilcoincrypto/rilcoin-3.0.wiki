@@ -5,7 +5,8 @@ Use the following instructions to mine a block on Ubuntu Server 18.04.
 
 ### 1) Update your Ubuntu machine.
 
-sudo apt-get update
+sudo apt-get update 
+
 sudo apt-get upgrade
 
 ### 2) Install the required dependencies.
@@ -20,7 +21,9 @@ sudo apt-get install libboost-all-dev
 ### 4) Install Berkeley DB.
 
 sudo add-apt-repository ppa:bitcoin/bitcoin
+
 sudo apt-get update
+
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
 
 ### 5) Download the daemon and tools from Github
@@ -32,6 +35,7 @@ wget "https://github.com/rilcoincrypto/rilcoin-3.0/releases/download/v3.0.0.0/ri
 ### 6) Extract the tar files.
 
 tar -xzvf rilcoin-daemon-linux.tar.gz
+
 tar -xzvf rilcoin-qt-linux.tar.gz
 
 ### 7) Install the daemon and tools.
@@ -41,19 +45,26 @@ sudo mv rilcoind rilcoin-cli rilcoin-tx /usr/bin/
 ### 8) Create the config file.
 
 mkdir $HOME/.rilcoin
+
 nano $HOME/.rilcoin/rilcoin.conf
 
 ### 9) Paste the following lines in rilcoin.conf.
 
 rpcuser=rpc_rilcoin
+
 rpcpassword=69c863e3356d3dae95df454a1  (you can change this password)
+
 rpcallowip=127.0.0.1
+
 listen=1
+
 server=1
+
 txindex=1
+
 daemon=1
 
-###10) Start the daemon.
+### 10) Start the daemon.
 
 rilcoind
 
