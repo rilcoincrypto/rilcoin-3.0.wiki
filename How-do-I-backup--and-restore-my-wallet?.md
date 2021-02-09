@@ -1,11 +1,5 @@
 
-# Here some tutorials:
-
-## Wallets backup
-
- BACKUP
-
--How do I backup my wallet?
+### -How do I backup my wallet?
 
 Use the following instructions to create a backup of your wallet.
 
@@ -15,7 +9,7 @@ Use the following instructions to create a backup of your wallet.
 
 
 
--How do I export a private key?
+### -How do I export a private key?
 
 Use the following instructions to export the private key of an address in your wallet.
 
@@ -51,7 +45,7 @@ VZt9WMWuJF5zbTCJSuX9cwZdtuMzPhz7EkAZUFBxsvak33wg8Kvr
 
 RESTORE
 
--How do I import a private key?
+### -How do I import a private key?
 
 Use the following instructions to import the private key of an address in your wallet.
 
@@ -81,7 +75,7 @@ Example:
 importprivkey VZt9WMWuJF5zbTCJSuX9cwZdtuMzPhz7EkAZUFBxsvak33wg8Kvr
 
 
--How do I restore my wallet?
+### -How do I restore my wallet?
 
 Use the following instructions to restore a backup of your wallet.
 
@@ -94,4 +88,4 @@ Note: replace “rilcoin” with the name of your coin.
 
 ## Thank you for supporting Rilcoin
 
-https://rilcoin.org/images/svg/tur.svg
+![](https://rilcoin.org/images/svg/tur.svg)
