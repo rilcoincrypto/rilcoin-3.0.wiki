@@ -1,8 +1,7 @@
-Welcome to the rilcoin-3.0 wiki!
 
-Here some tutorials:
+# Here some tutorials:
 
-Wallets backup
+## Wallets backup
 
  BACKUP
 
@@ -93,4 +92,6 @@ Note: replace “rilcoin” with the name of your coin.
 3) Make an (extra) backup of the file “wallet.dat”.
 4) Copy the file “wallet.dat” from your original backup to the folder “%APPDATA%\rilcoin\”.
 
+## Thank you for supporting Rilcoin
 
+https://rilcoin.org/images/svg/tur.svg
