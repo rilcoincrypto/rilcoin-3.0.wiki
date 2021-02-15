@@ -12,13 +12,10 @@ sudo apt-get upgrade
 ### 2) Install the required dependencies.
 
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-test-dev libboost-thread-dev libboost-all-dev libboost-program-options-dev
-sudo apt-get install libminiupnpc-dev libzmq3-dev libprotobuf-dev protobuf-compiler unzip software-properties-common
 
-### 3) For Ubuntu 12.04 and later or Debian 7 and later libboost-all-dev has to be installed:
+sudo apt-get install libminiupnpc-dev libzmq3-dev libprotobuf-dev protobuf-compiler software-properties-common
 
-sudo apt-get install libboost-all-dev
-
-### 4) Install Berkeley DB.
+### 3) Install Berkeley DB.
 
 sudo add-apt-repository ppa:bitcoin/bitcoin
 
@@ -26,29 +23,29 @@ sudo apt-get update
 
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
 
-### 5) Download the daemon and tools from Github
+### 4) Download the daemon and tools from Github
 
 wget "https://github.com/rilcoincrypto/rilcoin-3.0/releases/download/v3.0.0.0/rilcoin-daemon-linux.tar.gz" -O rilcoin-daemon-linux.tar.gz
 
 wget "https://github.com/rilcoincrypto/rilcoin-3.0/releases/download/v3.0.0.0/rilcoin-qt-linux.tar.gz" -O rilcoin-qt-linux.tar.gz
 
-### 6) Extract the tar files.
+### 5) Extract the tar files.
 
 tar -xzvf rilcoin-daemon-linux.tar.gz
 
 tar -xzvf rilcoin-qt-linux.tar.gz
 
-### 7) Install the daemon and tools.
+### 6) Install the daemon and tools.
 
 sudo mv rilcoind rilcoin-cli rilcoin-tx /usr/bin/
 
-### 8) Create the config file.
+### 7) Create the config file.
 
 mkdir $HOME/.rilcoin
 
 nano $HOME/.rilcoin/rilcoin.conf
 
-### 9) Paste the following lines in rilcoin.conf.
+### 8) Paste the following lines in rilcoin.conf.
 
 rpcuser=rpc_rilcoin
 
@@ -64,11 +61,11 @@ txindex=1
 
 daemon=1
 
-### 10) Start the daemon.
+### 9) Start the daemon.
 
 rilcoind
 
-### 11) Create a .sh file named mine.sh in the same folder where you extracted example-cli with the following content.
+### 10) Create a .sh file named mine.sh in the same folder where you extracted example-cli with the following content.
 
 #!/bin/bash
 
@@ -86,13 +83,13 @@ do
 
 done
 
-### 12) Save the file mine.sh.
+### 11) Save the file mine.sh.
 
-### 13) Make the file executable.
+### 12) Make the file executable.
 
 chmod +x mine.sh
 
-### 14) Execute mine.sh to start mining your first block.
+### 13) Execute mine.sh to start mining your first block.
 
 ./mine.sh
 
